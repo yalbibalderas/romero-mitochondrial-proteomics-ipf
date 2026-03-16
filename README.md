@@ -2,7 +2,7 @@
 
 Proteómica mitocondrial label-free de fibroblastos pulmonares de pacientes con fibrosis pulmonar idiopática (IPF) bajo condiciones de hipoxia. Incluye aislamiento de mitocondrias, análisis proteómico, y validación por western blot y microscopía electrónica.
 
-> **Proyecto relacionado:** Este estudio utiliza las mismas líneas celulares de fibroblastos que el análisis transcriptómico publicado en [Romero & Balderas-Martínez et al., Cells 2022](https://doi.org/10.3390/cells11193014). Ver repositorio: [romero-balderas-hypoxia-ipf-fibroblasts](https://github.com/yalbibalderas/romero-balderas-hypoxia-ipf-fibroblasts).
+> **Repositorio relacionado:** [romero-balderas-hypoxia-ipf-fibroblasts](https://github.com/yalbibalderas/romero-balderas-hypoxia-ipf-fibroblasts) — Análisis transcriptómico en fibroblastos IPF bajo hipoxia (Romero & Balderas-Martínez et al., Cells 2022).
 
 ## Cita
 
