@@ -29,6 +29,10 @@ romero-mitochondrial-proteomics-ipf/
 └── docs/                       # Manuscrito, suplementarios
 ```
 
+## Datos
+
+Los datos crudos de proteómica (195 GB, experimentos de Progenesis QI de 2023) no están en git. Viven en el NAS del laboratorio, share `proyecto-romero-proteomics-ipf` (en el servidor: `/vol/vol3/qnap/proyecto-romero-proteomics-ipf_nas/raw/Proteomics/`), con manifiesto sha256 verificado. Detalle: [docs/procedencia-datos-nas-2026-12-09.md](docs/procedencia-datos-nas-2026-12-09.md).
+
 ## Resumen del estudio
 
 Se aislaron mitocondrias de fibroblastos pulmonares (IPF vs control) bajo condiciones de hipoxia (1% O₂) y normoxia (21% O₂). Se realizó análisis proteómico label-free para caracterizar las diferencias en el perfil proteómico mitocondrial.
@@ -53,6 +57,10 @@ Mitochondrial label-free proteomics of lung fibroblasts from idiopathic pulmonar
 ### Citation
 
 Romero Y, et al. *Mitochondrial proteomics reveals reductive metabolism dependent on glutamine in fibroblasts of idiopathic pulmonary fibrosis under hypoxia.* Sci Rep. 2026;16(1):1555. doi: [10.1038/s41598-025-26911-3](https://doi.org/10.1038/s41598-025-26911-3).
+
+### Data
+
+Raw proteomics data (195 GB, Progenesis QI experiments from 2023) are not in git. They are stored on the lab NAS, share `proyecto-romero-proteomics-ipf`, with a verified sha256 manifest. See [docs/procedencia-datos-nas-2026-12-09.md](docs/procedencia-datos-nas-2026-12-09.md).
 
 ### Related data
 
