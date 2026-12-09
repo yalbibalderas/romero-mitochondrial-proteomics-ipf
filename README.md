@@ -31,7 +31,14 @@ romero-mitochondrial-proteomics-ipf/
 
 ## Datos
 
-Los datos crudos de proteómica (195 GB, experimentos de Progenesis QI de 2023) no están en git. Viven en el NAS del laboratorio, share `proyecto-romero-proteomics-ipf` (en el servidor: `/vol/vol3/qnap/proyecto-romero-proteomics-ipf_nas/raw/Proteomics/`), con manifiesto sha256 verificado. Detalle: [docs/procedencia-datos-nas-2026-12-09.md](docs/procedencia-datos-nas-2026-12-09.md).
+Ningún dato pesado está en git. Hay dos fuentes, que no son lo mismo:
+
+| Qué | Dónde | Tamaño |
+|---|---|---|
+| Crudos del espectrómetro (Synapt G2-Si, `.raw` en `.zip` por condición), tablas de péptidos por muestra y búsqueda de proteínas | **PRIDE [PXD064472](https://www.ebi.ac.uk/pride/archive/projects/PXD064472)** (público; doi: [10.6019/PXD064472](https://doi.org/10.6019/PXD064472)) | 47 archivos, 530 GB |
+| Proyectos de análisis de Progenesis QI v4.2 (`*.ProgenesisQIPExperiment` y carpetas `.Analysis`), búsquedas `.mgf`/`.mzid`, `proteins.csv` | NAS del laboratorio, share `proyecto-romero-proteomics-ipf` (en el servidor: `/vol/vol3/qnap/proyecto-romero-proteomics-ipf_nas/raw/Proteomics/`), manifiesto sha256 verificado | 641 archivos, 195 GB |
+
+Los proyectos de Progenesis solo están en el NAS; si se perdieran, se rehacen desde los crudos de PRIDE repitiendo el análisis. Detalle: [docs/procedencia-datos-nas-2026-12-09.md](docs/procedencia-datos-nas-2026-12-09.md).
 
 ## Resumen del estudio
 
@@ -60,7 +67,12 @@ Romero Y, et al. *Mitochondrial proteomics reveals reductive metabolism dependen
 
 ### Data
 
-Raw proteomics data (195 GB, Progenesis QI experiments from 2023) are not in git. They are stored on the lab NAS, share `proyecto-romero-proteomics-ipf`, with a verified sha256 manifest. See [docs/procedencia-datos-nas-2026-12-09.md](docs/procedencia-datos-nas-2026-12-09.md).
+No large data are kept in git. There are two distinct sources:
+
+- **Mass spectrometer raw files** (Synapt G2-Si `.raw`, zipped per condition), per-sample peptide tables and the protein search: public in **PRIDE [PXD064472](https://www.ebi.ac.uk/pride/archive/projects/PXD064472)** (doi: [10.6019/PXD064472](https://doi.org/10.6019/PXD064472)); 47 files, 530 GB.
+- **Progenesis QI v4.2 analysis projects** (`*.ProgenesisQIPExperiment` and `.Analysis` folders), `.mgf`/`.mzid` searches and `proteins.csv`: on the lab NAS, share `proyecto-romero-proteomics-ipf`, with a verified sha256 manifest; 641 files, 195 GB. These exist only on the NAS; if lost, they can be rebuilt from the PRIDE raw files by repeating the analysis.
+
+See [docs/procedencia-datos-nas-2026-12-09.md](docs/procedencia-datos-nas-2026-12-09.md).
 
 ### Related data
 

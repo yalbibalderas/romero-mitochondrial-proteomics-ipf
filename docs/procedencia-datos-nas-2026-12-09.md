@@ -13,6 +13,19 @@ laboratorio:
 | Fechas originales | `INVENTARIO-origen.tsv` (mayo y junio de 2023) |
 | Detalle | `PROCEDENCIA-2026-12-09.md` |
 
+## Relación con PRIDE
+
+El artículo depositó en **PRIDE PXD064472** (doi: 10.6019/PXD064472; 47 archivos, 530 GB,
+consultado el 2026-12-09) los crudos del espectrómetro (Synapt G2-Si, `.raw` comprimidos en un
+`.zip` por línea celular y condición, p. ej. `CCD8_Normoxia.zip`, `397_Hypoxia.zip`), las tablas
+de péptidos por muestra (`*_IA_final_peptide.csv`) y la búsqueda de proteínas
+(`Total_Proteins_Database_Search.csv`).
+
+Lo que está en el NAS **no** es una copia de PRIDE: son los proyectos de análisis de Progenesis QI
+v4.2 (alineamiento, detección de picos, normalización y cuantificación ya hechos) y sus búsquedas.
+Solo existen en el NAS. Si se perdieran, se pueden reconstruir descargando los crudos de PRIDE y
+repitiendo el análisis en Progenesis (software con licencia, en Windows).
+
 ## Cómo se copió
 
 1. Línea base en el origen (Mac de Yalbi): 644 archivos, 194,984,128,764 bytes; se excluyeron
